@@ -1,7 +1,6 @@
+> Updated January 28, 2020<br>
 > Florian Kainz<br>
 > Industrial Light & Magic<br>
-
-Updated January 28, 2020
 
 Overview 
 ========

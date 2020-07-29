@@ -1,4 +1,5 @@
-Florian Kainz, Industrial Light & Magic
+> Florian Kainz<br>
+> Industrial Light & Magic<br>
 
 Updated January 28, 2020
 

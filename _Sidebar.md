@@ -1,1 +1,0 @@
-[Interpreting OpenEXR Deep Pixels](https://github.com/smartin-13/openexr-website/wiki/Interpreting-OpenEXR-Deep-Pixels)
